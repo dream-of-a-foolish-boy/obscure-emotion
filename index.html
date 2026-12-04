@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171717">
+  <meta name="description" content="Photographs, writings, fragments and other nameless things.">
+  <title>The Obscure Emotion of Almost Being Alive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,450&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Home">THE OBSCURE EMOTION</a>
+    <nav aria-label="Main navigation"><a class="active" href="index.html">Collection</a><a href="about.html">About</a></nav>
+  </header>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">A PERSONAL ARCHIVE&nbsp; · &nbsp;EST. 2026</p>
+      <h1>The Obscure Emotion<br class="desktop-break"> of Almost Being Alive</h1>
+      <p class="intro-note">Photographs, writings &amp; other nameless things.</p>
+    </section>
+    <section class="gallery-section" aria-label="Collection of photographs and writings">
+      <div class="section-line"><span>THE COLLECTION</span><span id="entry-count">—</span></div>
+      <div class="gallery" id="gallery"></div>
+    </section>
+  </main>
+  <footer class="site-footer"><span>KEPT HERE, FOR A WHILE LONGER.</span><span>© <span id="year"></span></span></footer>
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close image">×</button>
+    <button class="lightbox-prev" id="lightbox-prev" aria-label="Previous image">←</button>
+    <figure><img id="lightbox-image" src="" alt=""><figcaption id="lightbox-caption"></figcaption></figure>
+    <button class="lightbox-next" id="lightbox-next" aria-label="Next image">→</button>
+  </div>
+  <script src="js/entries.js"></script><script src="js/main.js"></script>
+</body></html>
